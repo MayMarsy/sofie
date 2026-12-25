@@ -7,7 +7,11 @@ if (webApp && (webApp.initData || (webApp.platform && webApp.platform !== "unkno
     link.addEventListener("click", (event) => {
       if (event.defaultPrevented || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       try {
-        webApp.openLink(link.href);
+        if (link.hostname === "t.me") {
+          webApp.openTelegramLink(link.href);
+        } else {
+          webApp.openLink(link.href);
+        }
         event.preventDefault();
       } catch {
         // Use the ordinary link on clients without this Mini App API.

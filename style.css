@@ -245,10 +245,6 @@ h1 {
   font-family: system-ui, sans-serif;
   font-size: 0.73em;
   letter-spacing: 0.03em;
-  content: attr(data-url);
-}
-
-.link-card[href]::after {
   content: "↗";
 }
 
