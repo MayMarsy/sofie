@@ -293,6 +293,18 @@ h1 {
   content: "";
 }
 
+.platform-mark--lovense {
+  display: grid;
+  place-items: center;
+  color: #f3add3;
+  filter: drop-shadow(0 0 4px #d974ab6b);
+}
+
+.platform-mark--lovense::before {
+  content: "♥";
+  font: 1.1em / 1 system-ui, sans-serif;
+}
+
 @media (max-width: 700px) {
   body {
     padding: 26px clamp(10px, 3.4vw, 26px);
